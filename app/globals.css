@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Paleta tomada del logotipo oficial de RIXO */
+@theme {
+  --color-navy: #0b2076;
+  --color-navy-700: #091a5f;
+  --color-navy-900: #06124a;
+  --color-blue: #0175ff;
+  --color-blue-600: #0062d6;
+  --color-blue-50: #eaf3ff;
+  --color-mist: #f4f6fa;
+  --color-ink: #263247;
+  --color-muted: #5b677d;
+  --color-line: #e3e7ef;
+  --color-promo: #e5262b;
+  --color-sun: #ffc531;
+  --color-leaf: #1f9d55;
+
+  --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(11 32 118 / 0.04), 0 8px 24px -8px rgb(11 32 118 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(11 32 118 / 0.05), 0 18px 40px -12px rgb(11 32 118 / 0.22);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+@layer base {
+  body { @apply bg-white font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-navy; text-wrap: balance; }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+@utility section { @apply py-16 sm:py-24; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-primary { @apply btn bg-blue text-white shadow-soft hover:bg-blue-600; }
+@utility btn-navy { @apply btn bg-navy text-white hover:bg-navy-700; }
+@utility btn-outline { @apply btn border border-line bg-white text-navy hover:border-blue hover:text-blue; }
+@utility btn-ghost-light { @apply btn border border-white/30 text-white hover:bg-white/10; }
+@utility btn-wa { @apply btn bg-[#25D366] text-white hover:bg-[#1ebe5b]; }
+@utility card { @apply rounded-2xl border border-line bg-white shadow-soft; }
+@utility chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold; }
+@utility eyebrow { @apply text-xs font-bold tracking-[0.14em] text-blue uppercase; }
+@utility label { @apply mb-1.5 block text-sm font-medium text-ink; }
+@utility input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 focus:border-blue focus:ring-4 focus:ring-blue/15 focus:outline-none aria-invalid:border-promo; }
+@utility pending { @apply rounded border border-dashed border-sun bg-sun/10 px-1.5 py-0.5 text-xs font-medium text-[#8a6100]; }
+
+/* Animaciones discretas al desplazarse */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

@@ -1,0 +1,8 @@
+[
+  { "id": "encargado-tienda", "title": "Encargado de tienda", "description": "Coordina la operación diaria de la sucursal, el equipo y la atención al cliente.", "branch": null, "schedule": null, "open": true },
+  { "id": "cajero-vendedor", "title": "Cajero vendedor", "description": "Atiende a clientes, cobra en caja y mantiene el área de venta ordenada.", "branch": null, "schedule": null, "open": true },
+  { "id": "ayudante-tienda", "title": "Ayudante de tienda", "description": "Apoya en acomodo de mercancía, limpieza y despacho en mostrador.", "branch": null, "schedule": null, "open": true },
+  { "id": "encargado-inventarios", "title": "Encargado de inventarios", "description": "Controla entradas, salidas, conteos y mermas de mercancía.", "branch": null, "schedule": null, "open": true },
+  { "id": "administrativo", "title": "Personal administrativo", "description": "Apoya en procesos administrativos, captura de información y control documental.", "branch": null, "schedule": null, "open": true },
+  { "id": "operativo", "title": "Personal operativo", "description": "Apoya en carga, descarga, reparto interno y abastecimiento de sucursales.", "branch": null, "schedule": null, "open": true }
+]

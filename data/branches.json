@@ -1,0 +1,6 @@
+[
+  { "id": "itzel", "name": "Cremería Itzel", "zone": null, "address": null, "hours": "8:00 a. m. a 9:00 p. m.", "phone": null, "whatsapp": null, "photo": null, "mapsUrl": null, "embedUrl": null, "active": true },
+  { "id": "morelos", "name": "Cremería Morelos", "zone": null, "address": null, "hours": "8:00 a. m. a 9:00 p. m.", "phone": null, "whatsapp": null, "photo": null, "mapsUrl": null, "embedUrl": null, "active": true },
+  { "id": "martinez", "name": "Cremería Martínez", "zone": "Barrio de Guadalupe", "address": null, "hours": "8:00 a. m. a 9:00 p. m.", "phone": null, "whatsapp": null, "photo": null, "mapsUrl": null, "embedUrl": null, "active": true },
+  { "id": "don-cata", "name": "Don Cata", "zone": "Santa Juanita", "address": null, "hours": "8:00 a. m. a 9:00 p. m.", "phone": null, "whatsapp": null, "photo": null, "mapsUrl": null, "embedUrl": null, "active": true }
+]

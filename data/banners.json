@@ -1,0 +1,5 @@
+[
+  { "id": "temporada", "eyebrow": "Temporada decembrina", "title": "Todo para tus fiestas de fin de año", "text": "Encuentra productos de temporada, cremería y desechables para tus reuniones en cualquiera de nuestras sucursales.", "cta": "Ver productos de temporada", "href": "#productos", "tone": "navy" },
+  { "id": "ofertas", "eyebrow": "Cada semana", "title": "Nuevas ofertas en tu sucursal", "text": "Consulta las promociones vigentes y aprovecha precios especiales en menudeo y mayoreo.", "cta": "Ver ofertas", "href": "#ofertas", "tone": "blue" },
+  { "id": "mayoreo", "eyebrow": "Para negocios", "title": "Precios de mayoreo para tu negocio", "text": "Restaurantes, taquerías, cocinas económicas y tienditas: solicita tu cotización sin compromiso.", "cta": "Cotizar mayoreo", "href": "#mayoreo", "tone": "light" }
+]
