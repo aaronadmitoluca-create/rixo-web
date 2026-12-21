@@ -19,7 +19,7 @@
   --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  --shadow-soft: 0 1px 2px rgb(11 32 118 / 0.04), 0 8px 24px -8px rgb(11 32 118 / 0.12);
+  --shadow-soft: 0 1px 2px rgb(11 32 118 / 0.05), 0 6px 18px -10px rgb(11 32 118 / 0.14);
   --shadow-lift: 0 2px 4px rgb(11 32 118 / 0.05), 0 18px 40px -12px rgb(11 32 118 / 0.22);
 }
 
@@ -31,7 +31,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 
 @utility container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
 @utility section { @apply py-16 sm:py-24; }
-@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-[background-color,color,border-color,transform] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue disabled:cursor-not-allowed disabled:opacity-50; }
 @utility btn-primary { @apply btn bg-blue text-white shadow-soft hover:bg-blue-600; }
 @utility btn-navy { @apply btn bg-navy text-white hover:bg-navy-700; }
 @utility btn-outline { @apply btn border border-line bg-white text-navy hover:border-blue hover:text-blue; }

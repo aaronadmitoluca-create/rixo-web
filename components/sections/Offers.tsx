@@ -34,7 +34,7 @@ function OfferCard({ o, branches }: { o: Offer; branches: Branch[] }) {
   const where = o.branches === "todas" ? "Todas las sucursales" : o.branches.map((id) => branches.find((b) => b.id === id)?.name ?? id).join(", ");
 
   return (
-    <article className="card relative flex h-full flex-col overflow-hidden p-4 transition hover:-translate-y-0.5 hover:shadow-lift">
+    <article className="card relative flex h-full flex-col overflow-hidden p-4 transition-[box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:shadow-lift">
       {o.demo && <span className="absolute top-3 right-3 z-10 chip bg-sun/20 text-[#8a6100] ring-1 ring-sun">Ejemplo</span>}
       <span className={`absolute top-3 left-3 z-10 chip ${tagStyle[o.tag] ?? "bg-blue text-white"}`}>{o.tag}</span>
       <ProductArt department={o.department} image={o.image} name={o.name} />

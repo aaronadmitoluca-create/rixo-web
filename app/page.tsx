@@ -1,5 +1,6 @@
 import { Header } from "@/components/sections/Header";
-import { Hero } from "@/components/sections/Hero";
+import { Announcements, Hero } from "@/components/sections/Hero";
+import { Departments } from "@/components/sections/Departments";
 import { Benefits } from "@/components/sections/Benefits";
 import { Offers } from "@/components/sections/Offers";
 import { Catalog } from "@/components/sections/Catalog";
@@ -17,8 +18,10 @@ export default function Home() {
       <Header />
       <main id="contenido">
         <Hero />
-        <Benefits />
+        <Announcements />
+        <Departments />
         <Offers />
+        <Benefits />
         <Catalog />
         <Branches />
         <Wholesale />

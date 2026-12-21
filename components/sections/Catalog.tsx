@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Info, Search, Sparkles, Star, Tag } from "lucide-react";
 import { useProducts } from "@/lib/data";
 import { departments, departmentLabel } from "@/lib/departments";
@@ -22,7 +22,7 @@ const normalize = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, 
 
 function ProductCard({ p }: { p: Product }) {
   return (
-    <article className="card flex h-full flex-col p-3 transition hover:-translate-y-0.5 hover:shadow-lift">
+    <article className="card flex h-full flex-col p-3 transition-[box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:shadow-lift">
       <div className="relative">
         <ProductArt department={p.department} image={p.image} name={p.name} size="sm" />
         <div className="absolute top-2 left-2 flex flex-wrap gap-1">
@@ -48,6 +48,13 @@ export function Catalog() {
   const [q, setQ] = useState("");
   const [dep, setDep] = useState<DepartmentId | "todos">("todos");
   const [flag, setFlag] = useState<Flag>("todos");
+
+  // Los accesos de "Compra por departamento" aplican el filtro al llegar aquí
+  useEffect(() => {
+    const on = (e: Event) => { setDep((e as CustomEvent<DepartmentId>).detail); setFlag("todos"); setQ(""); };
+    window.addEventListener("rixo:departamento", on);
+    return () => window.removeEventListener("rixo:departamento", on);
+  }, []);
 
   const cats = departments.filter((d) => d.catalog);
   const results = useMemo(() => {

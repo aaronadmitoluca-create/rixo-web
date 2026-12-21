@@ -42,7 +42,7 @@ export function BannerCarousel() {
           <Megaphone aria-hidden="true" />
         </span>
         <div className="flex-1">
-          <p className={`text-xs font-bold tracking-[0.14em] uppercase ${light ? "text-blue" : "text-white/75"}`}>{b.eyebrow}</p>
+          <p className={`text-sm font-semibold ${light ? "text-blue" : "text-white/75"}`}>{b.eyebrow}</p>
           <p className={`mt-1 font-display text-xl font-bold sm:text-2xl ${light ? "text-navy" : "text-white"}`}>{b.title}</p>
           <p className={`mt-1 text-sm ${light ? "text-muted" : "text-white/80"}`}>{b.text}</p>
         </div>

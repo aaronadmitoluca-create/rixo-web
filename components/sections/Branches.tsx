@@ -18,8 +18,8 @@ function BranchCard({ b }: { b: Branch }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={b.photo} alt={`Fachada de ${b.name}`} loading="lazy" className="h-44 w-full object-cover" />
       ) : (
-        <div className="flex h-44 flex-col items-center justify-center gap-2 bg-gradient-to-br from-navy to-navy-700 text-white/80" role="img" aria-label={`Fotografía de ${b.name} pendiente`}>
-          <Store className="size-10" strokeWidth={1.4} aria-hidden="true" />
+        <div className="flex h-36 flex-col items-center justify-center gap-2 bg-blue-50 text-navy/50" role="img" aria-label={`Fotografía de ${b.name} pendiente`}>
+          <Store className="size-9" strokeWidth={1.3} aria-hidden="true" />
           <span className="text-xs">Fotografía de fachada próximamente</span>
         </div>
       )}
@@ -55,7 +55,7 @@ export function Branches() {
     <section id="sucursales" className="section bg-mist" aria-labelledby="sucursales-titulo">
       <div className="container-x">
         <div id="sucursales-titulo">
-          <SectionHeading eyebrow="Nuestras sucursales" title="Hay un RIXO cerca de ti" text={`Visítanos en cualquiera de nuestras ${branches.length} sucursales en ${site.city}. ${site.defaultHours}.`.replace("..", ".")} />
+          <SectionHeading title="Hay un RIXO cerca de ti" text={`Visítanos en cualquiera de nuestras ${branches.length} sucursales en ${site.city}. ${site.defaultHours}.`.replace("..", ".")} />
         </div>
         <ul className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {branches.map((b, k) => <Reveal as="li" key={b.id} delay={k * 70}><BranchCard b={b} /></Reveal>)}

@@ -13,13 +13,13 @@ const items = [
 
 export function Benefits() {
   return (
-    <section aria-labelledby="beneficios-titulo" className="section">
+    <section aria-labelledby="beneficios-titulo" className="pt-16 pb-2 sm:pt-24">
       <div className="container-x">
-        <div id="beneficios-titulo"><SectionHeading eyebrow="¿Por qué RIXO?" title="Beneficios de comprar con nosotros" center /></div>
-        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div id="beneficios-titulo"><SectionHeading title="Por qué comprar en RIXO" /></div>
+        <ul className="mt-12 grid gap-x-10 gap-y-10 border-t border-line pt-10 sm:grid-cols-2 lg:grid-cols-3">
           {items.map(({ Icon, title, text }, k) => (
-            <Reveal as="li" key={title} delay={k * 60} className="card flex gap-4 p-6">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue"><Icon aria-hidden="true" /></span>
+            <Reveal as="li" key={title} delay={k * 40} className="flex gap-4">
+              <Icon className="mt-0.5 size-7 shrink-0 text-blue" strokeWidth={1.6} aria-hidden="true" />
               <div>
                 <h3 className="text-lg font-semibold">{title}</h3>
                 <p className="mt-1 text-sm text-muted">{text}</p>
