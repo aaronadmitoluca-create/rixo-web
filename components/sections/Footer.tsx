@@ -35,7 +35,7 @@ export function Footer({ base = "" }: { base?: string }) {
         <div>
           <h2 className="font-display text-sm font-semibold tracking-wide text-white uppercase">Contacto</h2>
           <ul className="mt-4 grid gap-2 text-sm">
-            <li>WhatsApp: {site.whatsapp ? <a className="hover:text-white" href={`https://wa.me/${site.whatsapp}`}>{site.whatsapp}</a> : <span className="text-white/50">por confirmar</span>}</li>
+            <li>WhatsApp: {site.whatsapp ? <a className="hover:text-white" href={`https://wa.me/${site.whatsapp}`}>{site.whatsapp.slice(-10).replace(/(\d{3})(\d{3})(\d{4})/, "$1 $2 $3")}</a> : <span className="text-white/50">por confirmar</span>}</li>
             <li>Correo: {site.email ? <a className="hover:text-white" href={`mailto:${site.email}`}>{site.email}</a> : <span className="text-white/50">por confirmar</span>}</li>
           </ul>
           <div className="mt-5 flex gap-2">

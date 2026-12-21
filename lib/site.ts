@@ -15,7 +15,8 @@ export const site = {
   defaultHours: "Lunes a domingo, 8:00 a. m. a 9:00 p. m.",
   hoursNote: "Horario sujeto a cambios por sucursal.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.rixo.mx",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "",
+  // WhatsApp oficial de RIXO: 720 922 3705 (formato internacional para wa.me)
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "527209223705",
   email: null as string | null, // Correo de contacto pendiente
   social: {
     facebook: null as string | null,

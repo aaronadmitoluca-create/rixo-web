@@ -2,7 +2,7 @@
 
 El sitio muestra «Por confirmar» donde falta información. Para completarlo se necesita:
 
-- [ ] Número de WhatsApp Business principal (y, si aplica, uno por sucursal)
+- [x] Número de WhatsApp Business principal (720 922 3705) (y, si aplica, uno por sucursal)
 - [ ] Dirección, teléfono y horario exacto de cada sucursal
 - [ ] Fotografía de fachada de cada sucursal
 - [ ] Enlace de Google Maps de cada sucursal (y mapa de My Maps con las 4)
